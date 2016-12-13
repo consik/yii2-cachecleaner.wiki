@@ -1,1 +1,3 @@
-#Yii2 CacheCleaner Extension
+#Yii2 CacheCleaner Extension Wiki
+
+* [Installation](/Installation)
