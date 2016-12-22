@@ -5,4 +5,4 @@ Deletes cache values after updating ActiveRecord attributes
 1. ``` array $attributes = []``` - Associative array, where array keys is attributes name, array value is cache value(s) keys
 2. ``` string $cacheComponent = 'cache'``` - Name of the application cache component
 
-See [DocBlock](/consik/yii2-cachecleaner/ARUpdateCCBehavior.php#L18) for usage examples.
+See [DocBlock](/consik/yii2-cachecleaner/blob/master/ARUpdateCCBehavior.php#L18) for usage examples.
