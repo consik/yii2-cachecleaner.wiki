@@ -1,5 +1,3 @@
-## ARUpdateCCBehavior class description. [#docs](/ARUpdateCCBehavior.php#L18)
-
 Deletes cache values after updating ActiveRecord attributes
 
 ### Properties
