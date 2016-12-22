@@ -67,4 +67,4 @@ function someComponentAction()
 
 ### Other options for defining $events property
 
-See the doc block for [CacheCleanerBehavior::$events](/consik/yii2-cachecleaner/CacheCleanerBehavior.php#L47)
+See the doc block for [CacheCleanerBehavior::$events](/consik/yii2-cachecleaner/blob/master/CacheCleanerBehavior.php#L47)
