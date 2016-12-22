@@ -1,5 +1,3 @@
-## CacheCleanerBehavior class description
-
 ### Properties
 
 1. ``` array $events = []``` - Associative array where key is event name, value(array|string|null) is a cache key(s) to delete
