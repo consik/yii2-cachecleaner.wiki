@@ -34,9 +34,9 @@ public function behaviors()
 ```
 
 NOTE! When component initialize behaviors there is no attributes!
-To set cache keys with object attributes use callable param for defining. [#DocBlock](/CacheCleanerBehavior.php#L65)
+To set cache keys with object attributes use callable param for defining. [#DocBlock](/consik/yii2-cachecleaner/blob/master/CacheCleanerBehavior.php#L65)
 
-### Using [CacheUpdateEvent](/events/CacheUpdateEvent.php)
+### Using [CacheUpdateEvent](/consik/yii2-cachecleaner/blob/master/events/CacheUpdateEvent.php)
 
 There is a special class in package for triggering events when you change cache values, where you can send to handler action with values and define changed cache key(s).
 
